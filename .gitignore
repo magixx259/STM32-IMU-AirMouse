@@ -1,0 +1,15 @@
+Firmware/build/
+build/
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.zip
+__pycache__/
+.venv/
+.env*
+.vscode/
+.idea/
+.DS_Store

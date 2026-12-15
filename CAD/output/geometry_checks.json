@@ -1,0 +1,70 @@
+{
+  "switch_pitch_mm": 6.375,
+  "checked_lever_angles_deg": [
+    -2,
+    0,
+    1.35,
+    2.7
+  ],
+  "lever_loading_offset_mm": 9.0,
+  "lever_loading_poses_checked_per_side": 23,
+  "nominal_switch_compression_mm": 0.268,
+  "motor_connector_clearance_mm": 0.55,
+  "parts": {
+    "lower_housing": {
+      "volume_mm3": 42664.62,
+      "assembly_bounds_mm": [
+        -2.0,
+        106.0,
+        -26.0,
+        26.0,
+        0.0,
+        31.0
+      ]
+    },
+    "top_cover": {
+      "volume_mm3": 14866.18,
+      "assembly_bounds_mm": [
+        -2.0,
+        106.0,
+        -26.0,
+        26.0,
+        31.0,
+        33.7
+      ]
+    },
+    "handgrip": {
+      "volume_mm3": 74668.24,
+      "assembly_bounds_mm": [
+        -12.0,
+        79.0,
+        -15.0,
+        15.0,
+        -68.0,
+        0.0
+      ]
+    },
+    "trigger_left": {
+      "volume_mm3": 811.49,
+      "assembly_bounds_mm": [
+        45.01,
+        65.51,
+        -13.8,
+        -1.57,
+        -18.0,
+        11.85
+      ]
+    },
+    "trigger_right": {
+      "volume_mm3": 731.51,
+      "assembly_bounds_mm": [
+        45.01,
+        65.51,
+        1.21,
+        13.8,
+        -13.0,
+        11.85
+      ]
+    }
+  }
+}
