@@ -1,4 +1,8 @@
+<img src=".github/cover.png" width="100%" alt="STM32-IMU-AirMouse">
+
 # MC02 Air Mouse · STM32 有线体感鼠标
+
+[![Host tests](https://github.com/magixx259/STM32-IMU-AirMouse/actions/workflows/test.yml/badge.svg)](https://github.com/magixx259/STM32-IMU-AirMouse/actions/workflows/test.yml)　[运动测试](Firmware/tests/mouse_logic_test.c) · [外壳模型](CAD/output) · [固件](Firmware/src)
 
 A wired USB HID mouse built around the DM-MC02 and BMI088, with roll compensation, two independent buttons and a printable enclosure. **Prototype** · Host tests and firmware build verified. Hardware validation pending.
 
@@ -6,7 +10,7 @@ A wired USB HID mouse built around the DM-MC02 and BMI088, with roll compensatio
 
 ![外壳完整视图与剖视图，橙色和黄色分别表示左右键拨片](CAD/output/preview.png)
 
-[运动算法](Firmware/src/mouse_logic.c) · [离线测试](Firmware/tests/mouse_logic_test.c) · [STEP 装配](CAD/output/shell_assembly.step) · [外壳生成脚本](CAD/generate.py)
+[STEP 装配](CAD/output/shell_assembly.step) · [外壳生成脚本](CAD/generate.py)
 
 ## 先在电脑上试算法
 
@@ -59,6 +63,7 @@ cmake --build Firmware/build
 ## 外壳和连杆
 
 
+
 完整外壳为 118 × 52 × 约 102 mm。打印件和 STEP 装配均以毫米为单位。上盖箭头指向正前方。两块板倒置叠装，副板按键朝向握把，Type-C 从侧壁接入。按键中心相隔 6.375 mm。[STEP 装配](CAD/output/shell_assembly.step)
 
 | 打印件 | 文件 |
@@ -73,6 +78,7 @@ cmake --build Firmware/build
 2. 从 Type-C 同侧下方的小圆孔穿入直径 2 mm 的共用轴，依次穿过两侧支座和两根拨片。轴两端用挡件限位。拨片尾部下方的低台各贴约 2 mm 厚的软硅胶泡棉，先空装确认拨片能回弹。
 3. 把握把贴合下壳底面，从壳内向下拧入 M3 螺钉。达妙主板在上，副板在下，副板按键朝向拨片。断电对正 P16 和 P1 后插合两块板，对齐四个支柱，再用 M2 紧固件和绝缘垫圈固定。
 4. 达妙板的 Type-C 对准下壳侧面的长方孔。两根拨片上的 M2 调节孔可用来微调行程，调到压下有点击、松开能回弹后合上上盖，锁紧上盖的 M3 螺钉。
+
 
 ### 修改外壳
 
@@ -94,3 +100,7 @@ python CAD/generate.py
 开发和文档整理使用了 AI 辅助。硬件参考 [达妙 DM-MC02](https://github.com/dmBots/DM-MC02) 和 [Bosch BMI088](https://www.bosch-sensortec.com/en/products/motion-sensors/imus/bmi088)。本仓库仅包含外壳适配所需的几何参数，未附副板 EDA 工程。
 
 第三方代码保留各自的声明与许可，详见 [CMSIS](Firmware/vendor/cmsis/LICENSE.txt)、[Device](Firmware/vendor/device/LICENSE.txt)、[HAL](Firmware/vendor/hal/LICENSE.txt) 和 [USB Device](Firmware/vendor/usb/LICENSE.md)。USB Device 中间件受 ST SLA0044 约束，仅限与 ST 器件配合使用。其余未单独标明许可的内容暂未授予再分发许可。
+
+---
+
+[← magixx259 · 更多嵌入式项目](https://github.com/magixx259)

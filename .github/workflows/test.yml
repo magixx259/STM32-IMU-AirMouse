@@ -1,0 +1,16 @@
+name: Host tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  motion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test motion and button logic without hardware
+        run: |
+          gcc -std=c11 -Wall -Wextra -Werror -IFirmware/include Firmware/tests/mouse_logic_test.c Firmware/src/mouse_logic.c -lm -o "$RUNNER_TEMP/mouse-test"
+          "$RUNNER_TEMP/mouse-test"
